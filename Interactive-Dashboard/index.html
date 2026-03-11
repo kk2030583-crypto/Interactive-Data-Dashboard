@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <h1>Interactive Data Dashboard</h1>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#user">User</a>
+    <a href="#weather">Weather</a>
+    <a href="#todo">To-Do</a>
+    <a href="#products">Products</a>
+  </nav>
+
+  <button id="modeToggle">Dark / Light</button>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <h2>Welcome to Interactive Data Dashboard</h2>
+  <p>Generate users, check weather, manage tasks, and search products in one place.</p>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="hero">
+
+<h2>About This Project</h2>
+
+<p>
+The Interactive Data Dashboard is developed using HTML, CSS, and JavaScript.
+This project demonstrates how different web technologies work together to
+create an interactive and dynamic user interface.
+</p>
+
+</section>
+
+<div class="dashboard">
+
+<!-- Random User -->
+<div class="card" id="user">
+
+<h2>Random User Generator</h2>
+
+<button id="generateUserBtn">Generate User</button>
+<button id="clearUsersBtn">Clear Users</button>
+
+<div id="userLoader" class="loader"></div>
+<div id="userContainer"></div>
+
+</div>
+
+<!-- Weather -->
+<div class="card" id="weather">
+
+<h2>Weather Search</h2>
+
+<input type="text" id="cityInput" placeholder="Enter city">
+<button id="searchWeatherBtn">Search</button>
+
+<div id="weatherResult"></div>
+
+</div>
+
+<!-- To-Do -->
+<div class="card" id="todo">
+
+<h2>To-Do List</h2>
+
+<input type="text" id="taskInput" placeholder="Enter task">
+
+<button id="addTaskBtn">Add Task</button>
+<button id="saveTasksBtn">Save Tasks</button>
+<button id="clearTasksBtn">Clear All</button>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<!-- Products -->
+<div class="card" id="products">
+
+<h2>Product Search</h2>
+
+<input type="text" id="searchInput" placeholder="Search product...">
+
+<ul id="productList">
+<li>Laptop</li>
+<li>Phone</li>
+<li>Headphones</li>
+<li>Keyboard</li>
+<li>Mouse</li>
+<li>Camera</li>
+<li>Smartwatch</li>
+<li>Tablet</li>
+<li>Speaker</li>
+<li>Monitor</li>
+</ul>
+
+</div>
+
+</div>
+
+<footer class="footer">
+
+<div class="footer-content">
+
+<p><strong>Interactive Data Dashboard</strong></p>
+
+<p>
+This project demonstrates API integration, DOM manipulation,
+LocalStorage usage, and responsive design using HTML, CSS, and JavaScript.
+</p>
+
+<p>
+Features: Random User Generator | Weather Search | To-Do List | Product Filter
+</p>
+
+<p>Developed by <strong>Kuruba Keerthana</strong></p>
+
+<p>© 2026 Interactive Dashboard Project</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
